@@ -17197,7 +17197,7 @@
     }
   },
   "first_observed_at": "2026-12-02T01:52:00.865778+00:00",
-  "last_observed_at": "2026-12-28T06:25:18.419560+00:00",
+  "last_observed_at": "2026-12-29T06:18:04.578336+00:00",
   "month": "2026-12",
   "providers": {
     "AWS": {
@@ -17205,31 +17205,31 @@
       "baseline_at": null,
       "baselined": true,
       "checks": 26,
-      "failed_checks": 1
+      "failed_checks": 2
     },
     "AZURE": {
       "alerts_sent": 0,
       "baseline_at": null,
       "baselined": true,
       "checks": 27,
-      "failed_checks": 0
+      "failed_checks": 1
     },
     "GCP": {
       "alerts_sent": 0,
       "baseline_at": null,
       "baselined": true,
       "checks": 27,
-      "failed_checks": 0
+      "failed_checks": 1
     },
     "OCI": {
       "alerts_sent": 0,
       "baseline_at": null,
       "baselined": true,
       "checks": 27,
-      "failed_checks": 0
+      "failed_checks": 1
     }
   },
   "report_sent_at": null,
-  "runs": 27,
+  "runs": 28,
   "version": 1
 }
